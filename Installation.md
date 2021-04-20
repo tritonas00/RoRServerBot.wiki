@@ -10,7 +10,7 @@
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
 - [Linux installation](#linux-installation)
-  * [Install Required Packages](#install-required-packages)
+  * [Installing required packages](#installing-required-packages)
   * [Downloading the bot](#downloading-the-bot-1)
   * [Configuration](#configuration-1)
   * [Running the bot](#running-the-bot-1)
@@ -97,7 +97,7 @@ If everything has been setup correctly, after a few seconds the bot should conne
 
 For this tutorial I will assume you're running Arch Linux.
 
-## Install required packages
+## Installing required packages
 
 Install the required packages: 
 ```
