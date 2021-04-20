@@ -2,7 +2,7 @@
 
 - [Introduction](#introduction)
 - [Prerequisites](#prerequisites)
-- [IRC server](#irc-server)
+- [Discord server](#discord-server)
 - [Windows installation](#windows-installation)
   * [Installing Python](#installing-python)
   * [Installing discord.py](#installing-discordpy)
