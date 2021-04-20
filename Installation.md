@@ -119,7 +119,7 @@ To setup the bot's configuration, see the [Configuration](https://github.com/tri
 
 ## Running the bot 
 
-Finally, to run the bot type:
+Finally run the bot:
 
 ```
 python -B services_start.py
