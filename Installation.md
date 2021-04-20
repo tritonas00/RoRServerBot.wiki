@@ -66,7 +66,7 @@ Download the latest release zip from the [GitHub](https://github.com/tritonas00/
 
 Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
 
-![Extracted](https://i.imgur.com/MTiSSNv.png)
+![Extracted](https://i.imgur.com/T7uuA2z.png)
 
 ## Different Python directory
 
