@@ -16,7 +16,7 @@
   * [Running the bot](#running-the-bot-1)
 - [Making the bot a server admin](#making-the-bot-a-server-admin)
 - [Troubleshooting](#troubleshooting)
-  * [Bot doesn't connect to Discord](#bot-doesn-t-connect-to-discord)
+  * [Bot doesn't connect to Discord](#bot-doesnt-connect-to-discord)
   * [Bot doesn't join RoR server](#bot-doesn-t-join-ror-server)
   * [Other errors](#other-errors)
 
