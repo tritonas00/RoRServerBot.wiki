@@ -66,7 +66,7 @@ Open Command Prompt, type `py -3 -m pip install -U discord.py` and hit Enter:
 
 ![discord](https://i.imgur.com/ZsU2EIZ.png)
 
-discord.py has been installed. 
+discord.py has been installed, you may now close the Command Prompt window. 
 
 ## Downloading the bot 
 
