@@ -84,7 +84,7 @@ To setup the bot's configuration, see the [Configuration](https://github.com/tri
 
 Finally, to start the bot, double-click `start_bot.bat`.  
 
-If you get a Windows SmartScreen warning, click More info then Run anyway.
+If you get a Windows SmartScreen warning, click More info then Run anyway:
 
 ![smart](https://i.imgur.com/gbstlwR.png)
 
