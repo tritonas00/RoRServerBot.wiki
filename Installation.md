@@ -78,7 +78,7 @@ Extract the zip into a new directory that's easy to access, preferably in the sa
 
 ## Configuration
 
-To setup the bot's configuration, see the [Configuration](https://github.com/CuriousMike56/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
+To setup the bot's configuration, see the [Configuration](https://github.com/tritonas00/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
 
 ## Running the bot 
 
@@ -113,7 +113,7 @@ cd RoRServerBot
 
 ## Configuration
 
-To setup the bot's configuration, see the [Configuration](https://github.com/CuriousMike56/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
+To setup the bot's configuration, see the [Configuration](https://github.com/tritonas00/RoRServerBot/wiki/Configuration) page. Once you're done configuring, return to this page to run the bot.
 
 ## Running the bot 
 
