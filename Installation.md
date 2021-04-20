@@ -82,7 +82,7 @@ To setup the bot's configuration, see the [Configuration](https://github.com/tri
 
 ## Running the bot 
 
-Finally, to start the bot, Open Command Prompt and navigate to the bot's directory (in this case `Desktop\RoRServerBot-master`):  
+Finally, to start the bot, οpen Command Prompt and navigate to the bot's directory (in this case `Desktop\RoRServerBot-master`):  
 type `cd Desktop\RoRServerBot-master` and hit Enter  
 Then start the bot:  
 type `python -B services_start.py` and hit Enter  
