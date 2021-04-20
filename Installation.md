@@ -6,7 +6,6 @@
 - [Windows installation](#windows-installation)
   * [Installing Python](#installing-python)
   * [Downloading the bot](#downloading-the-bot)
-  * [Different Python directory](#different-python-directory)
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
 - [Linux installation](#linux-installation)
@@ -67,36 +66,6 @@ Download the latest master branch zip from the [GitHub](https://github.com/trito
 Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
 
 ![Extracted](https://i.imgur.com/T7uuA2z.png)
-
-## Different Python directory
-
-This step is only required if you installed Python into a different directory. 
-
-If you installed Python in the default directory (`C:\Python27`), skip this section.
-
-In the bot directory, right click `start_bot.bat` then click `Edit` to open the file in Notepad.
-
-If you get a Windows SmartScreen warning, click `More info` then  `Run anyway`:
-
-![SmartScreen](https://i.imgur.com/2V2uBgh.png)
-
-![Notepad](https://i.imgur.com/yCTiYLJ.png)
-
-If you installed Python into a different location, for example `C:\Program Files\Python27\python.exe`, change `C:\Python27\python.exe` to that directory. Example:
-
-```
-C:\Python27\python.exe -B services_start.py
-pause
-```
-
-would become
-
-```
-C:\Program Files\Python27\python.exe -B services_start.py
-pause
-```
-
-Save and close the file. 
 
 ## Configuration
 
