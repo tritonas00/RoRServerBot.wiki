@@ -5,6 +5,7 @@
 - [IRC server](#irc-server)
 - [Windows installation](#windows-installation)
   * [Installing Python](#installing-python)
+  * [Installing discord.py](#installing-discordpy)
   * [Downloading the bot](#downloading-the-bot)
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
@@ -30,6 +31,7 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 - Windows or APT-based (e.g. Ubuntu) Linux system
 - RoRNet 2.43 multiplayer server 
 - Python 3.7 or higher
+- discord.py
 - Discord server
 - A brain, basic computer knowledge, and some patience
 
@@ -58,6 +60,14 @@ The installation of Python will begin. Once finished, click Close.
 ![python2](https://i.imgur.com/sxUGmxS.png)
 
 Python has been installed. 
+
+## Installing discord.py 
+
+Open Command Prompt, type `py -3 -m pip install -U discord.py` and hit Enter:
+
+![discord](https://i.imgur.com/ZsU2EIZ.png)
+
+discord.py has been installed. 
 
 ## Downloading the bot 
 
