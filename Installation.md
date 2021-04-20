@@ -10,11 +10,10 @@
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
 - [Linux installation](#linux-installation)
-  * [Checking Python version](#checking-python-version)
+  * [Install Required Packages](#install-required-packages)
   * [Downloading the bot](#downloading-the-bot-1)
   * [Configuration](#configuration-1)
   * [Running the bot](#running-the-bot-1)
-- [Bot identification](#bot-identification)
 - [Making the bot a server admin](#making-the-bot-a-server-admin)
 - [Troubleshooting](#troubleshooting)
   * [Bot doesn't connect to IRC](#bot-doesn-t-connect-to-irc)
@@ -28,7 +27,7 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 
 # Prerequisites
 
-- Windows or APT-based (e.g. Ubuntu) Linux system
+- Windows or Linux system (e.g. Arch Linux)
 - RoRNet 2.43 multiplayer server 
 - Python 3.7 or higher
 - discord.py
@@ -96,91 +95,20 @@ If everything has been setup correctly, after a few seconds the bot should conne
 
 # Linux installation
 
-For this tutorial I will assume you're running on a APT-based system (e.g. Ubuntu), have `sudo` (root) access and have `wget`/`unzip`/`screen` installed.
+For this tutorial I will assume you're running Arch Linux.
 
-## Checking Python version
+## Install required packages
 
-Open a terminal (CTRL+ALT+T) and type `python2`.  The output depends on your system/Linux distribution.
-
-If you receive the following, Python 2.7 is already installed, you can continue onto the next section.
-
+Install the required packages: 
 ```
-Python 2.7.17 (default, Nov  7 2019, 10:07:09) 
-[GCC 9.2.1 20191008] on linux2
-Type "help", "copyright", "credits" or "license" for more information.
-```
-
-If Python 2.7 isn't installed, you will receive the following:
-
-```
-Command 'python2' not found, but can be installed with:
-
-sudo apt install python2          # version 2.7.17-1, or
-sudo apt install python2-minimal  # version 2.7.17-1
-```
-
-Install Python 2.7 by executing:
-
-```
-sudo apt install python2
-```
-
-Once installed, test it by typing `python2`.  You should now receive the same welcome message as the first example. 
-
-To exit Python, type `quit()`.
+sudo pacman -S git python python-pip
+pip install discord.py
+````
 
 ## Downloading the bot 
-
-First, create a directory where you want the bot files to be located. For this tutorial, I will create a folder in my home directory:
-
 ```
-cd ~
-mkdir RoRServerBot
-```
-
-Change into that directory:
-
-```
+git clone https://github.com/tritonas00/RoRServerBot
 cd RoRServerBot
-```
-
-In a web browser, open the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page.
-
-Right click the link to the latest release zip (`RoRServerBot-2020.03.zip`  at the time of writing) and click `Copy link location`
-
-Return to the terminal and type the following to download the release zip:
-
-```
-wget <zip link>
-```
-
-Replace `<zip link>` with the link you copied earlier. Example:
-
-```
-wget https://github.com/CuriousMike56/RoRServerBot/releases/download/2020.03/RoRServerBot-2020.03.zip
-```
-
-Once downloaded, Extract the zip contents:
-
-```
-unzip RoRServerBot-2020.03.zip
-```
-
-Replace ` RoRServerBot-2020.03.zip` with the latest release name if required.
-
-You should now have the bot files in the directory you created earlier. Confirm by typing `dir`:
-
-```
-configuration-example.xml  README.md	  RoRServerBot-2020.03.zip  TruckToName.py
-ircclient.py	   recordings	  services_start.py
-IRC_client.py	   RoR_client.py  start_bot.bat
-irclib.py	   RoRnet.py	  truckname\ extractor
-```
-
-Delete the zip as it is no longer required:
-
-```
-rm RoRServerBot-2020.03.zip 
 ```
 
 ## Configuration
@@ -189,55 +117,15 @@ To setup the bot's configuration, see the [Configuration](https://github.com/Cur
 
 ## Running the bot 
 
-Since the bot will exit if the terminal is closed, we will use `screen` to keep the bot alive. 
-
-Create a screen session by typing:
+Finally, to run the bot type:
 
 ```
-screen -S rorbot
-```
-
-This will open a new screen session with the name `rorbot`.
-
-And finally, to run the bot type:
-
-```
-python2 -B services_start.py
+python -B services_start.py 2>dev/null
 ```
 
 The `-B` is important as it prevents the bot directory from being cluttered by `.pyc` files.
 
-To detach from the screen session, press `CTRL+A` then `d`.
-
-To rejoin the screen session, type `screen -r rorbot`.
-
-If the session needs be killed, press `CTRL+A` then `k`, followed by `y` to confirm.
-
-If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
-
-![RunningBotLinux](https://i.imgur.com/VO7LVTH.png)
-
-![IRC](https://i.imgur.com/OLD1ckq.png)
-
-# Bot identification
-
-In order to use admin-only commands in IRC, you must first authenticate with the bot. 
-
-Type the following in IRC:
-
-```
-/msg botName identify aUsername aPassword
-```
-
-`botName` being the name of your bot and `aUsername aPassword` being the login info you set in `configuration.xml`.
-
-If successful, the bot will reply
-
-```
-[syst] You are now identified as global admin
-```
-
-If login fails, make sure you've set the correct info in your configuration file.
+If everything has been setup correctly, after a few seconds the bot should connect to Discord and join the server!
 
 # Making the bot a server admin 
 
@@ -283,9 +171,9 @@ Save the file and restart your server. Your bot should now be admin!
 
 # Troubleshooting
 
-## Bot doesn't connect to IRC
+## Bot doesn't connect to Discord
 
-If the bot fails to connect to IRC, check your configuration's IRCclient section. Use the same settings in your IRC client to make sure they're correct.
+If the bot fails to connect to Discord, check your configuration's Discordclient section. 
 
 ## Bot doesn't join RoR server 
 
