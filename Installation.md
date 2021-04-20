@@ -36,7 +36,7 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 
 # Discord server 
 
-To provide server output and control, the bot connects to an Discord server via a Discord bot. You can create your own server [(How do I create a server)](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) and a Bot [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html) or use already existing ones.
+To provide server output and control, the bot connects to an Discord server via a Discord Bot. You can create your own server [(How do I create a server)](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) and a Bot [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html) or use already existing ones.
 
 This will be discussed further in the configuration section. 
 
