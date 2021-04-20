@@ -24,26 +24,19 @@
 # Introduction
 
 This page will guide you though the setup of the Rigs of Rods multiplayer bot. 
-This tutorial assumes you have a RoRNet 2.42 server already setup and running. If not, see the [Multiplayer server setup page](https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/).
+This tutorial assumes you have a RoRNet 2.43+ server already setup and running. If not, see the [Multiplayer server setup page](https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/).
 
 # Prerequisites
 
 - Windows or APT-based (e.g. Ubuntu) Linux system
-- RoRNet 2.42 multiplayer server 
-- Python 2.7.3 - 2.7.17
-- IRC server (highly recommended, but optional)
+- RoRNet 2.43 multiplayer server 
+- Python 3.7 or higher
+- Discord server
 - A brain, basic computer knowledge, and some patience
 
-# IRC server 
+# Discord server 
 
-To provide server output and control, the bot connects to an IRC server. We highly recommend you create your own private IRC server using [InspIRCd](http://www.inspircd.org/) or [UnrealIRCd](https://www.unrealircd.org/). But you can use a public IRC server instead, such as Freenode.
-
-If you find setting up your own IRC server to be too difficult or you simply only care about the in-game features, you have the option to disable IRC support. 
-However, this will greatly limit the bot's functionality:
-
-- No server output/control outside of RoR 
-- Only in-game commands can be used 
-- If the event of a server crash, you will have to kill and restart the bot, rather than just typing `!connect` in IRC
+To provide server output and control, the bot connects to an Discord server via a Discord bot. You can create your own server [(How do I create a server)](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) and a Bot [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html) or use already existing ones.
 
 This will be discussed further in the configuration section. 
 
