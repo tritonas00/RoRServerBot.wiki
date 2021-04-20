@@ -62,7 +62,7 @@ Python has been installed.
 
 ## Downloading the bot 
 
-Download the latest release zip from the [Releases](https://github.com/CuriousMike56/RoRServerBot/releases) page. 
+Download the latest release zip from the [GitHub](https://github.com/tritonas00/RoRServerBot/archive/refs/heads/master.zip) page. 
 
 Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
 
