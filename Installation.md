@@ -44,11 +44,11 @@ This will be discussed further in the configuration section.
 
 ## Installing Python
 
-First, Download the latest version of Python 2.7 (2.7.17) for your OS type (64-bit or 32-bit):
+First, Download the latest version of Python (3.9.4) for your OS type (64-bit or 32-bit):
 
-[64-bit](https://www.python.org/ftp/python/2.7.17/python-2.7.17.amd64.msi)
+[64-bit](https://www.python.org/ftp/python/3.9.4/python-3.9.4-amd64.exe)
 
-[32-bit](https://www.python.org/ftp/python/2.7.17/python-2.7.17.msi)
+[32-bit](https://www.python.org/ftp/python/3.9.4/python-3.9.4.exe)
 
 Once downloaded, double-click to run the setup.
 
