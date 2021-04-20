@@ -120,7 +120,7 @@ To setup the bot's configuration, see the [Configuration](https://github.com/Cur
 Finally, to run the bot type:
 
 ```
-python -B services_start.py 2>dev/null
+python -B services_start.py
 ```
 
 The `-B` is important as it prevents the bot directory from being cluttered by `.pyc` files.
