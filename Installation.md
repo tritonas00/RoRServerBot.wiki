@@ -83,17 +83,16 @@ To setup the bot's configuration, see the [Configuration](https://github.com/Cur
 
 ## Running the bot 
 
-Finally, to start the bot, double-click `start_bot.bat`.
+Finally, to start the bot, Open Command Prompt and navigate to the bot's directory (in this case `Desktop\RoRServerBot-master`):  
+type `cd Desktop\RoRServerBot-master` and hit Enter  
+Then start the bot:  
+type `python -B services_start.py` and hit Enter  
 
-If you get a Windows SmartScreen warning, click `More info` then  `Run anyway`:
+If everything has been setup correctly, after a few seconds the bot should connect to Discord and join the server!
 
-![SmartScreen](https://i.imgur.com/2V2uBgh.png)
+![connect](https://i.imgur.com/QKUK6LO.png)
 
-If everything has been setup correctly, after a few seconds the bot should connect to IRC (if enabled) and join the server!
-
-![BotStarted](https://i.imgur.com/qwL59eR.png)
-
-![IRC](https://i.imgur.com/OLD1ckq.png)
+![connect](https://i.imgur.com/UPdk6Xz.png)
 
 # Linux installation
 
