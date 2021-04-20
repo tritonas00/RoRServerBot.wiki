@@ -106,6 +106,8 @@ pip install discord.py
 ````
 
 ## Downloading the bot 
+
+Get the master branch: 
 ```
 git clone https://github.com/tritonas00/RoRServerBot
 cd RoRServerBot
