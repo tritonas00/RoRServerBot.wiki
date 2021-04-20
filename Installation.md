@@ -65,7 +65,7 @@ Download the latest master branch zip from the [GitHub](https://github.com/trito
 
 Extract the zip into a new directory that's easy to access, preferably in the same folder as your server files:
 
-![Extracted](https://i.imgur.com/T7uuA2z.png)
+![bot](https://i.imgur.com/T7uuA2z.png)
 
 ## Configuration
 
