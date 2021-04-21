@@ -176,7 +176,7 @@ Save the file and restart your server. Your bot should now be admin!
 
 ## Bot doesn't connect to Discord
 
-If the bot fails to connect to Discord, check your configuration's Discordclient section. 
+If the bot fails to connect to Discord, check your configuration's Discordclient section and discord channel ID. 
 
 ## Bot doesn't join RoR server 
 
