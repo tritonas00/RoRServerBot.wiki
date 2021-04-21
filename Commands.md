@@ -40,23 +40,21 @@ Commands labeled (Admin only) requires you to be a server admin or moderator to 
 
 These commands can only be used in Discord.
 
-Commands labeled (Admin only) requires you to be a server admin or moderator to use them.
-
 UID is the player ID, it is shown using `!playerlist` or `!list`.
 
 | Command        | Description                                                                                                                                                                                       | Example                                  |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| !connect       | (Admin only) Connects to a RoR server. Useful in the event of a server crash.                                                                                                              | !connect                                 |
-| !disconnect    | (Admin only) Disconnects from a RoR server.                                                                                                                                                | !disconnect                              |
-| !msg           | (Admin only) Sends a message to the server. Includes your Discord username.                                                                                                                    | !msg Hello world!                        |
-| !rawmsg        | (Admin only) Sends a message to the server as the bot.   Can also be used for some in-game commands.                                                                                                                             | !rawmsg Hello world!  or !rawmsg !motd                    |
+| !connect       | Connects to a RoR server. Useful in the event of a server crash.                                                                                                              | !connect                                 |
+| !disconnect    | Disconnects from a RoR server.                                                                                                                                                | !disconnect                              |
+| !msg           | Sends a message to the server. Includes your Discord username.                                                                                                                    | !msg Hello world!                        |
+| !rawmsg        | Sends a message to the server as the bot.   Can also be used for some in-game commands.                                                                                                                             | !rawmsg Hello world!  or !rawmsg !motd                    |
 | !playerlist            | Displays player list with current vehicles                                                                                                                                                        | !playerlist                                      |
 | !list          | Displays a simplified player list (useful if you just need the UID)                                                                                                                               | !list                                    |
-| !kick          | (Admin only) Kicks a user.                                                                                                                                                                 | !kick UID reason                         |
-| !ban           | (Admin only) Bans a user.                                                                                                                                                                  | !ban UID reason                          |
-| !bans          | (Admin only) Displays current banned users.                                                                                                                                                | !bans                                    |
-| !unban | (Admin only) Unbans a user.                                                                                                                                                                                    | !unban UID                       |
-| !rawmsg !unban | (Admin only) Unbans a user.                                                                                                                                                                                    | !rawmsg !unban UID                       |
+| !kick          | Kicks a user.                                                                                                                                                                 | !kick UID reason                         |
+| !ban           | Bans a user.                                                                                                                                                                  | !ban UID reason                          |
+| !bans          | Displays current banned users.                                                                                                                                                | !bans                                    |
+| !unban | Unbans a user.                                                                                                                                                                                    | !unban UID                       |
+| !rawmsg !unban | Unbans a user.                                                                                                                                                                                    | !rawmsg !unban UID                       |
 | !info          | Returns server info.                                                                                                                                                                              | !info                                    |
 
 
@@ -64,11 +62,11 @@ These commands are not implemented yet.
 
 | Command        | Description                                                                                                                                                                                       | Example                                  |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| !shutdown      | (Admin only) Disconnects from all servers and closes the bot.                                                                                                                              | !shutdown                                |
-| !say           | (Admin only) Sends a message as the host. Can be used to privately message players.                                                                                                        | !say message or !say UID private message |
-| !warn          | (Admin only) Sends a private warning message to a player. If no message is specified, (This is an official warning. Please read our rules using the !rules command.) will be sent instead. | !warn UID or !warn UID reason            |
+| !shutdown      | Disconnects from all servers and closes the bot.                                                                                                                              | !shutdown                                |
+| !say           | Sends a message as the host. Can be used to privately message players.                                                                                                        | !say message or !say UID private message |
+| !warn          | Sends a private warning message to a player. If no message is specified, (This is an official warning. Please read our rules using the !rules command.) will be sent instead. | !warn UID or !warn UID reason            |
 | !pi            | Displays info of a user.                                                                                                                                                                          | !pi UID                                  |
 | !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
-| !serverlist    | (Admin only) Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
-| !admins        | (Admin only) Returns a list of users authenticated with the bot as a private message.                                                                                                      | !admins                                  |
+| !serverlist    | Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
+| !admins        | Returns a list of users authenticated with the bot as a private message.                                                                                                      | !admins                                  |
 | !fps       | Returns current bot FPS.                                                                                                      | !fps                              
