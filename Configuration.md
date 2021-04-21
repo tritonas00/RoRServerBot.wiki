@@ -6,7 +6,7 @@
   * [Linux](#linux)
 - [Default configuration](#default-configuration)
 - [General](#general)
-- [IRCclient](#ircclient)
+- [Discord](#discord)
 - [RoRclient](#rorclient)
 - [End](#end)
 
@@ -40,39 +40,33 @@ To open `configuration.xml`, use `nano`:
 nano configuration.xml
 ```
 
-You can also use a graphical editor, such as Ubuntu's default Text Editor.
-
-![UbuntuTextEditor](https://i.imgur.com/3iIxoxa.png)
-
 # Default configuration
 
 ```
 <?xml version="1.0"?>
 <!--
 	This is XML, if you don't know XML, look it up.
-	It's really easy, if you can host a RoR-server, host an IRC-server,
-	host this bot, then I assume that you can read/write XML as well.
+	It's really easy, if you can host a RoR-server, host this bot,
+	then I assume that you can read/write XML as well.
 	
 	There're 3 sections in this file:
 	  - The general configuration with some general stuff in it
-	  - The IRC configuration
+	  - The Discord configuration
 	  - The RoR-server(s) configuration
 	Quite self-explanatory.
 	
 	Minimal configuration:
 		<configuration>
-			<IRCclient>
-				<server host="yourHost" />
-			</IRCclient>
+			<Discordclient>
+				<bot token="" />
+			</Discordclient>
 			<RoRclients>
 				<RoRclient>
 					<server host="yourHost" port=somePort />
-					<irc channel="#someChannel" />
+					<discord channel="" />
 				</RoRclient>
 			</RoRclients>
 		</configuration>
-	
-	note: IRCclient has 3 capitals and RoRclient(s) has 2 capitals. All the rest has no capitals
  -->
 <configuration>
 
@@ -80,36 +74,20 @@ You can also use a graphical editor, such as Ubuntu's default Text Editor.
 		<version>2020.03</version>
 		<fullversion>2020.03</fullversion>
 		<logfile append="yes" level="debug">RoRservices.log</logfile> <!-- that doesn't work -->
-		<admins> <!-- global - root - admins here -->
-			<!-- these admins have access to advanced functionality of the bot itself
-			e.g.: restart/shutdown/add a server/...
-			login via IRC using the identify command:
-			/msg myRoRbot identify uUsername aPassword-->
-			<admin username="aUsername" password="aPassword" />
-		</admins>
 	</general>
 
-	<IRCclient>
-	<!-- By default, the bot is controlled though an IRC server. 
-	If you wish to only use the in-game features, remove the comment tags from the <skip_irc/> line below.  -->
-	<!--	<skip_irc/> -->
-		<server host="example.com" port="6667" />
-		<user nickname="RoR_Services" realname="RoR server monitor" username="RoR_Services" password="" />
-		<oper username="" password="" />
-		<nickserv servicename="" username="" password="" />
-		<local address="" port="0" />
-		<ssl>no</ssl>
-		<ipv6>no</ipv6>
-	</IRCclient>
+	<Discordclient>
+		<bot token="" />
+	</Discordclient>
 	
 	<RoRclients>
 		<RoRclient id="myServer1" enabled="yes">
 			<server host="example.com" port="12000" password="" />
 			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
-			<irc channel="#ror-server" />
-			<admins>
-				<admin username="" password="" />
-			</admins>
+			<!-- Copy and paste the channel ID here. To get the channel ID you must first enter 
+			Developer Mode from User Settings -> Appearance -> Advanced -> and toggle on/off
+			for Developer Mode -->
+			<discord channel="" />
 			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
 				<announcement>Hi, I'm an announcement</announcement>
 				<announcement>And I'm the second announcement.</announcement>
@@ -124,23 +102,16 @@ You can also use a graphical editor, such as Ubuntu's default Text Editor.
 This is the default configuration file. It contains 3 sections:
 
 - General bot info 
-- IRC server configuration
+- Discord server configuration
 - RoR server(s) configuration
 
 # General 
 
 ```
-	<general>
+        <general>
 		<version>2020.03</version>
 		<fullversion>2020.03</fullversion>
 		<logfile append="yes" level="debug">RoRservices.log</logfile> <!-- that doesn't work -->
-		<admins> <!-- global - root - admins here -->
-			<!-- these admins have access to advanced functionality of the bot itself
-			e.g.: restart/shutdown/add a server/...
-			login via IRC using the identify command:
-			/msg myRoRbot identify uUsername aPassword-->
-			<admin username="aUsername" password="aPassword" />
-		</admins>
 	</general>
 ```
 
@@ -159,92 +130,15 @@ Version info. Leave it at the default.
 
 Logging settings. Not currently used.
 
-```
-		<admins> <!-- global - root - admins here -->
-			<!-- these admins have access to advanced functionality of the bot itself
-			e.g.: restart/shutdown/add a server/...
-			login via IRC using the identify command:
-			/msg myRoRbot identify uUsername aPassword-->
-			<admin username="aUsername" password="aPassword" />
-		</admins>
-```
-
-This defines 'global' admins, or people who have access to all servers and advanced bot functionality (disconnect, shutdown, etc).
-
-Set the admin username and password in the `<admin username="aUsername" password="aPassword" />` line. Make it unique, as anyone with access can shutdown the bot!
-
-# IRCclient
+# Discord
 
 ```
-	<IRCclient>
-	<!-- By default, the bot is controlled though an IRC server. 
-	If you wish to only use the in-game features, remove the comment tags from the <skip_irc/> line below.  -->
-	<!--	<skip_irc/> -->
-		<server host="example.com" port="6667" />
-		<user nickname="RoR_Services" realname="RoR server monitor" username="RoR_Services" password="" />
-		<oper username="" password="" />
-		<nickserv servicename="" username="" password="" />
-		<local address="" port="0" />
-		<ssl>no</ssl>
-		<ipv6>no</ipv6>
-	</IRCclient>
+	<Discordclient>
+		<bot token="" />
+	</Discordclient>
 ```
 
-Defines IRC server info. This section is optional if you wish to disable IRC support and just use the in-game features. 
-
-To disable IRC, remove the `<!--` before and `-->` after `<skip_irc/>`:
-
-```
-	<!-- By default, the bot is controlled though an IRC server. 
-	If you wish to only use the in-game features, remove the comment tags from the <skip_irc/> line below.  -->
-	<skip_irc/>
-```
-
-Otherwise, leave the line commented out and continue on.
-
-```
-<server host="example.com" port="6667" />
-```
-
-Server hostname and port. If you're hosting your own IRC server, set your [public IP](https://www.google.com/search?&q=what+is+my+ip) as the hostname. Default non-SSL port is `6667`. If using a public server, look up the appropriate connection info. Make sure it works by connecting using your IRC client. 
-
-```
-<user nickname="RoR_Services" realname="RoR server monitor" username="RoR_Services" password="" />
-```
-
-User info the bot will use to connect to IRC. Nickname is the display name, Real name and username are shown when someone performs a WHOIS on the bot. 
-
-If the IRC server you're connecting to has a password, set it in the `password=""` line.
-
-```
-<oper username="" password="" />
-```
-
-If you're hosting your own IRC server, you can make the bot an operator to help prevent the bot from being rate limited. Otherwise, ignore this. 
-
-```
-<nickserv servicename="" username="" password="" />
-```
-
-Most public servers have a user authentication service, usually called NickServ. If you're using a public server, you can authorize the bot with NickServ here assuming you've created the login info.  Otherwise, ignore this. 
-
-```
-<local address="" port="0" />
-```
-
-Unused.
-
-```
-<ssl>no</ssl>
-```
-
-If you're using an SSL port to connect to IRC (e.g. `6697`) set this to `yes`. Otherwise, leave it at `no`.
-
-```
-<ipv6>no</ipv6>
-```
-
-If the IRC server hostname uses IPV6, set this to `yes`. In most cases, leave it at `no`.
+Defines Discord server bot token. You should have Discord bot's token when you created it [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html).
 
 # RoRclient
 
@@ -253,10 +147,10 @@ If the IRC server hostname uses IPV6, set this to `yes`. In most cases, leave it
 		<RoRclient id="myServer1" enabled="yes">
 			<server host="example.com" port="12000" password="" />
 			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
-			<irc channel="#ror-server" />
-			<admins>
-				<admin username="" password="" />
-			</admins>
+			<!-- Copy and paste the channel ID here. To get the channel ID you must first enter 
+			Developer Mode from User Settings -> Appearance -> Advanced -> and toggle on/off
+			for Developer Mode -->
+			<discord channel="channel ID" />
 			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
 				<announcement>Hi, I'm an announcement</announcement>
 				<announcement>And I'm the second announcement.</announcement>
@@ -277,10 +171,10 @@ You can connect to multiple servers by copying the `<RoRclient` - `</RoRclient>`
 		<RoRclient id="myServer1" enabled="yes">
 			<server host="example.com" port="12000" password="" />
 			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
-			<irc channel="#first-server" />
-			<admins>
-				<admin username="" password="" />
-			</admins>
+			<!-- Copy and paste the channel ID here. To get the channel ID you must first enter 
+			Developer Mode from User Settings -> Appearance -> Advanced -> and toggle on/off
+			for Developer Mode -->
+			<discord channel="channel ID 1" />
 			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
 				<announcement>Hi, I'm an announcement</announcement>
 				<announcement>And I'm the second announcement.</announcement>
@@ -290,10 +184,10 @@ You can connect to multiple servers by copying the `<RoRclient` - `</RoRclient>`
 		<RoRclient id="myServer2" enabled="yes">
 			<server host="example.com" port="12001" password="" />
 			<user name="Services" token="515cf64ec28c445ca5786ec7122d7154" language="en_US" />
-			<irc channel="#second-server" />
-			<admins>
-				<admin username="" password="" />
-			</admins>
+			<!-- Copy and paste the channel ID here. To get the channel ID you must first enter 
+			Developer Mode from User Settings -> Appearance -> Advanced -> and toggle on/off
+			for Developer Mode -->
+			<discord channel="channel ID 2" />
 			<announcements delay="600" enabled="yes"> <!-- delay in seconds -->
 				<announcement>Hi, I'm an announcement</announcement>
 				<announcement>And I'm the second announcement.</announcement>
@@ -326,18 +220,16 @@ For an explanation on how to use the token, see [Making the bot a server admin](
 **IMPORTANT: Do NOT use the default token to make your bot admin! This is the unhashed token, anyone could copy it into their RoR settings and become admin on your server!**
 
 ```
-<irc channel="#ror-server" />
+<discord channel="channel ID" />
 ```
 
-IRC channel to join, if enabled.
+Discord channel to connect. To get the channel ID you must first enter Developer Mode in your Discord server from User Settings -> Advanced -> Developer Mode -> toggle On:
 
-```
-<admins>
-	<admin username="" password="" />
-</admins>
-```
+![dev](https://i.imgur.com/Det325q.png)
 
-This defines 'per-server' admins, or people who only have moderation access to that specific server. If only one person (you) will be a bot (global) admin, you can ignore this. 
+Then right click to the channel you want and Copy ID:
+
+![dev](https://i.imgur.com/9cPzClE.png)
 
 ```
 <announcements delay="600" enabled="yes"> <!-- delay in seconds -->
