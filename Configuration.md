@@ -223,7 +223,7 @@ For an explanation on how to use the token, see [Making the bot a server admin](
 <discord channel="channel ID" />
 ```
 
-Discord channel to connect. To get the channel ID you must first enter Developer Mode in your Discord server from User Settings -> Advanced -> Developer Mode -> toggle On:
+Discord channel to connect. To get the channel ID you must first enter Developer Mode from User Settings -> Advanced -> Developer Mode -> toggle On:
 
 ![dev](https://i.imgur.com/Det325q.png)
 
