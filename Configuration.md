@@ -227,7 +227,7 @@ Discord channel to connect. To get the channel ID you must first enter Developer
 
 ![dev](https://i.imgur.com/Det325q.png)
 
-Then right click to the channel you want and Copy ID:
+Then right click to the channel you want and press Copy ID:
 
 ![dev](https://i.imgur.com/9cPzClE.png)
 
