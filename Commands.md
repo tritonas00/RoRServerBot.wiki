@@ -57,7 +57,7 @@ UID is the player ID, it is shown using `!playerlist` or `!list`.
 | !unban | Unbans a user.                                                                                                                                                                                    | !unban UID                       |
 | !rawmsg !unban | Unbans a user.                                                                                                                                                                                    | !rawmsg !unban UID                       |
 | !info          | Returns server info.                                                                                                                                                                              | !info                                    |
-
+| !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
 
 These commands are not implemented yet.
 
@@ -66,7 +66,6 @@ These commands are not implemented yet.
 | !say           | Sends a message as the host. Can be used to privately message players.                                                                                                        | !say message or !say UID private message |
 | !warn          | Sends a private warning message to a player. If no message is specified, (This is an official warning. Please read our rules using the !rules command.) will be sent instead. | !warn UID or !warn UID reason            |
 | !pi            | Displays info of a user.                                                                                                                                                                          | !pi UID                                  |
-| !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
 | !serverlist    | Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
 | !admins        | Returns a list of users authenticated with the bot as a private message.                                                                                                      | !admins                                  |
 | !fps       | Returns current bot FPS.                                                                                                      | !fps                              
