@@ -44,6 +44,7 @@ UID is the player ID, it is shown using `!playerlist` or `!list`.
 
 | Command        | Description                                                                                                                                                                                       | Example                                  |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| !help       | Displays available commands.                                                                                                              | !help                                 |
 | !connect       | Connects to a RoR server. Useful in the event of a server crash.                                                                                                              | !connect                                 |
 | !disconnect    | Disconnects from a RoR server.                                                                                                                                                | !disconnect                              |
 | !shutdown      | Disconnects from all servers and closes the bot.                                                                                                                              | !shutdown                                |
