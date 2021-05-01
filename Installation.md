@@ -90,7 +90,7 @@ If you get a Windows SmartScreen warning, click More info then Run anyway:
 
 If everything has been setup correctly, after a few seconds the bot should connect to Discord and join the server!
 
-![connect](https://i.imgur.com/2qbiwXY.png)
+![connect](https://i.imgur.com/O6B9TIe.png)
 
 ![connect](https://i.imgur.com/UkWtwYv.png)
 
