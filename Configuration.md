@@ -5,7 +5,6 @@
   * [Windows](#windows)
   * [Linux](#linux)
 - [Default configuration](#default-configuration)
-- [General](#general)
 - [Discord](#discord)
 - [RoRclient](#rorclient)
 - [End](#end)
@@ -49,8 +48,7 @@ nano configuration.xml
 	It's really easy, if you can host a RoR-server, host this bot,
 	then I assume that you can read/write XML as well.
 	
-	There're 3 sections in this file:
-	  - The general configuration with some general stuff in it
+	There're 2 sections in this file:
 	  - The Discord configuration
 	  - The RoR-server(s) configuration
 	Quite self-explanatory.
@@ -69,12 +67,6 @@ nano configuration.xml
 		</configuration>
  -->
 <configuration>
-
-	<general>
-		<version>2020.03</version>
-		<fullversion>2020.03</fullversion>
-		<logfile append="yes" level="debug">RoRservices.log</logfile> <!-- that doesn't work -->
-	</general>
 
 	<Discordclient>
 		<bot token="" />
@@ -99,36 +91,10 @@ nano configuration.xml
 </configuration>
 ```
 
-This is the default configuration file. It contains 3 sections:
+This is the default configuration file. It contains 2 sections:
 
-- General bot info 
 - Discord server configuration
 - RoR server(s) configuration
-
-# General 
-
-```
-        <general>
-		<version>2020.03</version>
-		<fullversion>2020.03</fullversion>
-		<logfile append="yes" level="debug">RoRservices.log</logfile> <!-- that doesn't work -->
-	</general>
-```
-
-This section begins the configuration. It defines basic bot info.
-
-```
-		<version>2020.03</version>
-		<fullversion>2020.03</fullversion>
-```
-
-Version info. Leave it at the default. 
-
-```
-<logfile append="yes" level="debug">RoRservices.log</logfile> <!-- that doesn't work -->
-```
-
-Logging settings. Not currently used.
 
 # Discord
 
