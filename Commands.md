@@ -32,7 +32,7 @@ Commands labeled (Admin only) requires you to be a server admin or moderator to 
 | -playback start filename    | (Admin only) Starts playback of a recording.                                                                                                  | -playback start drift    |
 | -playback pause filename    | (Admin only) Pauses playback.                                                                                                                 | -playback pause drift    |
 | -playback continue filename | (Admin only) Resumes playback. NOTE: When resuming, the recording will play faster than normal. It will return to normal after a few seconds. | -playback continue drift |
-| -playback stop filename     | (Admin only) Stops playback. NOTE: Stopping a recording does not delete the vehicle. You will have to restart the bot to remove it.           | -playback stop drift     |
+| -playback stop filename     | (Admin only) Stops playback.           | -playback stop drift     |
 | -getpos                     | Returns your current character or vehicle position.                                                                                           | -getpos                  |
 | -fps                        | Returns current bot FPS.                                                                                                                      | -fps                     |
 
