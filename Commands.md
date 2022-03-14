@@ -30,9 +30,9 @@ Commands labeled (Admin only) requires you to be a server admin or moderator to 
 | -record continue            | (Admin only) Resume recording.                                                                                                                | -record continue         |
 | -record stop                | (Admin only) Stops recording and saves to file.                                                                                               | -record stop             |
 | -playback start filename    | (Admin only) Starts playback of a recording.                                                                                                  | -playback start drift    |
-| -playback pause filename    | (Admin only) Pauses playback.                                                                                                                 | -playback pause drift    |
-| -playback continue filename | (Admin only) Resumes playback. NOTE: When resuming, the recording will play faster than normal. It will return to normal after a few seconds. | -playback continue drift |
-| -playback stop filename     | (Admin only) Stops playback.           | -playback stop drift     |
+| -playback pause    | (Admin only) Pauses playback.                                                                                                                 | -playback pause    |
+| -playback continue | (Admin only) Resumes playback. NOTE: When resuming, the recording will play faster than normal. It will return to normal after a few seconds. | -playback continue |
+| -playback stop     | (Admin only) Stops playback.           | -playback stop     |
 | -getpos                     | Returns your current character or vehicle position.                                                                                           | -getpos                  |
 | -fps                        | Returns current bot FPS.                                                                                                                      | -fps                     |
 
