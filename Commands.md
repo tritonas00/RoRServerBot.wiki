@@ -61,4 +61,5 @@ UID is the player ID, it is shown using `!playerlist` or `!list`.
 | !info          | Returns server info.                                                                                                                                                                              | !info                                    |
 | !stats         | Returns various server stats. May not be accurate.                                                                                                                                                | !stats                                   |
 | !serverlist    | Returns a list of servers the bot is connected to.                                                                                                                            | !serverlist                              |
-| !fps       | Returns current bot FPS.                                                                                                      | !fps                              |          
+| !fps       | Returns current bot FPS. | !fps   
+| !api       | Query the multiplayer API. | !api                              |                
