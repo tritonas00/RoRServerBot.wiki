@@ -5,7 +5,7 @@
 - [Discord server](#discord-server)
 - [Windows installation](#windows-installation)
   * [Installing Python](#installing-python)
-  * [Installing discord.py](#installing-discordpy)
+  * [Installing discord.py and requests](#installing-discordpy-and-requests)
   * [Downloading the bot](#downloading-the-bot)
   * [Configuration](#configuration)
   * [Running the bot](#running-the-bot)
@@ -30,7 +30,7 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 - Windows or Linux system (e.g. Arch Linux)
 - RoRNet 2.43 multiplayer server 
 - Python 3.7 or higher
-- discord.py
+- discord.py, requests
 - Discord server
 - A brain, basic computer knowledge, and some patience
 
@@ -60,13 +60,15 @@ The installation of Python will begin. Once finished, click Close.
 
 Python has been installed. 
 
-## Installing discord.py 
+## Installing discord.py and requests
 
 Open Command Prompt, type `py -3 -m pip install -U discord.py` and hit Enter:
 
 ![discord](https://i.imgur.com/ZsU2EIZ.png)
 
-discord.py has been installed, you may now close the Command Prompt window. 
+discord.py has been installed. Then type `py -3 -m pip install -U requests` and hit Enter to install requests.
+
+You may now close the Command Prompt window. 
 
 ## Downloading the bot 
 
@@ -104,6 +106,7 @@ Install the required packages:
 ```
 sudo pacman -S git python python-pip
 pip install discord.py
+pip install requests
 ````
 
 ## Downloading the bot 
