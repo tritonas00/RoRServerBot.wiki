@@ -30,7 +30,7 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 - Windows or Linux system (e.g. Arch Linux)
 - RoRNet 2.43 multiplayer server 
 - Python 3.7 or higher
-- discord.py, requests
+- discord.py 1.7.3, requests
 - Discord server
 - A brain, basic computer knowledge, and some patience
 
