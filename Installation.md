@@ -62,7 +62,7 @@ Python has been installed.
 
 ## Installing discord.py and requests
 
-Open Command Prompt, type `py -3 -m pip install discord.py==1.7.3` and hit Enter.
+Open Command Prompt, type `py -3 -m pip install discord.py==1.7.3` and hit Enter.   
 Then type `py -3 -m pip install requests` and hit Enter.
 
 You may now close the Command Prompt window. 
