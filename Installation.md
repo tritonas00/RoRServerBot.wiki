@@ -105,7 +105,7 @@ For this tutorial I will assume you're running Arch Linux.
 Install the required packages: 
 ```
 sudo pacman -S git python python-pip
-pip install discord.py
+pip install discord.py==1.7.3
 pip install requests
 ````
 
