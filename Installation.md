@@ -29,16 +29,14 @@ This tutorial assumes you have a RoRNet 2.43+ server already setup and running. 
 
 - Windows or Linux system (e.g. Arch Linux)
 - RoRNet 2.43 multiplayer server 
-- Python 3.7 or higher
-- discord.py 1.7.3, requests
+- Python 3.8 or higher
+- discord.py v2.0 or higher, requests
 - Discord server
 - A brain, basic computer knowledge, and some patience
 
 # Discord server 
 
-To provide server output and control, the bot connects to an Discord server via a Discord Bot. You can create your own server [(How do I create a server)](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) and a Bot [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html) or use already existing ones.
-
-This will be discussed further in the configuration section. 
+To provide server output and control, the bot connects to an Discord server via a Discord Bot. You can create your own server [(How do I create a server)](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) and a Bot [(Creating a Bot Account)](https://discordpy.readthedocs.io/en/stable/discord.html). Also make sure to enable [Privileged Intents](https://discordpy.readthedocs.io/en/stable/intents.html#privileged-intents).
 
 # Windows installation
 
@@ -62,9 +60,7 @@ Python has been installed.
 
 ## Installing discord.py and requests
 
-Open Command Prompt, type `py -3 -m pip install discord.py==1.7.3` and hit Enter.   
-Then type `py -3 -m pip install requests` and hit Enter.
-
+Open Command Prompt, type `py -3 -m pip install discord.py requests` and hit Enter.   
 You may now close the Command Prompt window. 
 
 ## Downloading the bot 
@@ -102,8 +98,7 @@ For this tutorial I will assume you're running Arch Linux.
 Install the required packages: 
 ```
 sudo pacman -S git python python-pip
-pip install discord.py==1.7.3
-pip install requests
+pip install discord.py requests
 ````
 
 ## Downloading the bot 
