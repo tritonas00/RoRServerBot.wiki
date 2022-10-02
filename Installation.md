@@ -60,7 +60,7 @@ Python has been installed.
 
 ## Installing discord.py and requests
 
-Open Command Prompt, type `py -3 -m pip install discord.py requests` and hit Enter.   
+Open Command Prompt, type `py -3 -m pip install -U discord.py requests` and hit Enter.   
 You may now close the Command Prompt window. 
 
 ## Downloading the bot 
@@ -98,7 +98,7 @@ For this tutorial I will assume you're running Arch Linux.
 Install the required packages: 
 ```
 sudo pacman -S git python python-pip
-pip install discord.py requests
+python3 -m pip install -U discord.py requests
 ````
 
 ## Downloading the bot 
