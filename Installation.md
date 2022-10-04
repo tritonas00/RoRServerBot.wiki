@@ -61,7 +61,7 @@ Python has been installed.
 ## Installing discord.py and requests
 
 Open Command Prompt, type `py -3 -m pip install -U discord.py requests` and hit Enter.   
-You may now close the Command Prompt window. 
+After the installation is completed you may close the Command Prompt window. 
 
 ## Downloading the bot 
 
