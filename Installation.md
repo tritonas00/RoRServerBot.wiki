@@ -23,12 +23,12 @@
 # Introduction
 
 This page will guide you though the setup of the Rigs of Rods multiplayer bot. 
-This tutorial assumes you have a RoRNet 2.43+ server already setup and running. If not, see the [Multiplayer server setup page](https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/).
+This tutorial assumes you have a RoRNet 2.44 server already setup and running. If not, see the [Multiplayer server setup page](https://docs.rigsofrods.org/gameplay/multiplayer-server-setup/).
 
 # Prerequisites
 
 - Windows or Linux system (e.g. Arch Linux)
-- RoRNet 2.43 multiplayer server 
+- RoRNet 2.44 multiplayer server 
 - Python 3.8 or higher
 - discord.py v2.0 or higher, requests
 - Discord server
